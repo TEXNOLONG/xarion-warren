@@ -1,3 +1,9 @@
+# XARION / warren
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 # Warren
 
 AI-native security alert management — not just AI-assisted, but built from the ground up to let AI agents perform the work of security analysts.
